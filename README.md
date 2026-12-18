@@ -4,6 +4,18 @@ A [Herdr](https://herdr.dev) layout: a pixel-art office above your terminals whe
 
 ![Agent Pixel Office](preview.png)
 
+## Changelog
+
+One line per change, newest first.
+
+<!-- Format: add a line "YYYY-MM-DD  One-line summary" at the top of the box. No links or bold inside it; details go in RECIPE.md. -->
+
+```text
+2026-12-18  🎉 First release: the pixel office plus the Files, Changes, PR/CI, Media and Cron panels.
+```
+
+## What it adds
+
 It builds on [herdr-office](https://github.com/DustyPolk/herdr-office) by DustyPolk (same office and pixel art) and adds:
 
 - remote agents at real desks with a machine badge, instead of a video call
