@@ -1,0 +1,4 @@
+{
+  "place": "none",
+  "link_handlers": [{ "kind": "file", "pattern": "(?i)\\.(mp4|mov|mkv|webm|avi|m4v|png|jpe?g|gif|webp|wav|mp3|m4a)$" }]
+}

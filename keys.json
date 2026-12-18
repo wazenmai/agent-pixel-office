@@ -1,0 +1,13 @@
+{
+  "layout:agent-pixel-office": {
+    "ctrl-shift-i": "layout.toggle:office",
+    "ctrl-shift-m": "apo-tabs.media",
+    "ctrl-shift-g": "layout.toggle:pr-ci-panel",
+    "ctrl-shift-j": "layout.toggle:cron-panel"
+  },
+  "mod:apo-files": {
+    "ctrl-f": "apo-files.find",
+    "f3": "apo-files.find-next",
+    "shift-f3": "apo-files.find-prev"
+  }
+}
